@@ -25,6 +25,8 @@ The whole thing is one file: [PROMPT.md](PROMPT.md).
    ultracode: read PROMPT.md and run it exactly as written
    ```
 
+That first command turns on Ultracode, which lets Claude plan the work as workflows, and starts the session at extra-high effort. It needs Claude Code 2.1.203 or later. To choose the model, type `/model` before step 3.
+
 The prompt assumes you're asleep. It tells Claude not to stop and ask questions. When it has to choose, it decides, writes one line in a file called `DECISIONS.md`, and keeps going.
 
 ## Before you press enter
@@ -37,8 +39,19 @@ It is a big run. I ran this on a Claude Ultra plan and it used about a quarter o
 
 Ten films, 12 to 20 seconds each, at 1080p with no sound, plus a `REPORT.md` with every film's scores.
 
-This is the first night's prompt, so the first night is what you'll get. On my first night the reviewers failed all ten films, and each one shipped with the label "best effort". The films in the video also had a second night, with my notes on how the crew should work.
+This is the first night's prompt, so the first night is what you'll get. On my first night the reviewers failed all ten films, and each one shipped with the label "best effort". The films in the video also had a second night, with my notes on how the crew should work. Those notes are in [NIGHT-TWO.md](NIGHT-TWO.md).
+
+## Two known flaws in this prompt
+
+I left `PROMPT.md` exactly as it ran, so it still has both.
+
+- **Reviewers suggest fixes.** Every defect has a `suggested_fix`, and on my first night following those fixes caused new defects in five films. [NIGHT-TWO.md](NIGHT-TWO.md) has the one change that stops it.
+- **The photo test.** The lake brief (V09) says "photoreal", but only the desk brief (V01) makes "does it pass as a photo" a pass condition. My showrunner had to rule on that in the middle of the night. If you want the lake held to the same test, add it to V09's specific checks.
 
 ## Make your own films
 
 The ten films are ten descriptions in plain English at the bottom of the file, sections V01 to V10. Swap in your own.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
